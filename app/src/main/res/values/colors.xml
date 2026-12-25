@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_dark">#0D0F14</color>
+    <color name="bg_surface">#161A23</color>
+    <color name="bg_surface_elevated">#1F2533</color>
+    <color name="bg_card_pressed">#283044</color>
+    <color name="accent">#3B82F6</color>
+    <color name="accent_soft">#263B82F6</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#9CA3AF</color>
+    <color name="text_muted">#6B7280</color>
+    <color name="divider">#1FFFFFFF</color>
+    <color name="player_pill_bg">#55000000</color>
+    <color name="player_scrim_top">#B8000000</color>
+    <color name="player_scrim_bottom">#CC000000</color>
+    <color name="seekbar_track">#59FFFFFF</color>
+    <color name="seekbar_progress">#FFFFFFFF</color>
+    <color name="subtitle_shadow">#DD000000</color>
+</resources>

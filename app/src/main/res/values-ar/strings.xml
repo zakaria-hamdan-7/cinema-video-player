@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Cinema Player</string>
+    <string name="folders_title">المجلدات</string>
+    <string name="search_hint">ابحث عن فيديو أو مجلد...</string>
+    <string name="permission_title">إذن الوصول للفيديوهات</string>
+    <string name="permission_desc">اسمح للتطبيق بالوصول إلى فيديوهات الهاتف لتصفح المجلدات وتشغيل الفيديوهات بسلاسة.</string>
+    <string name="grant_permission">السماح بالوصول</string>
+    <string name="pick_video_fallback">فتح ملف فيديو</string>
+    <string name="pick_folder_saf">فتح مجلد مخصص</string>
+    <string name="empty_folders">لا توجد مجلدات فيديو في هذا الجهاز.</string>
+    <string name="empty_videos">لا توجد فيديوهات في هذا المجلد.</string>
+    <string name="continue_watching">متابعة المشاهدة</string>
+    <string name="folders_count_fmt">%1$d مجلد • %2$d فيديو</string>
+    <string name="video_count_one">فيديو واحد</string>
+    <string name="video_count_many">%1$d فيديو</string>
+    <string name="last_played">آخر تشغيل</string>
+
+    <string name="screen_locked">الشاشة مقفلة</string>
+    <string name="screen_unlocked">تم إلغاء القفل</string>
+    <string name="screenshot_saved">تم حفظ اللقطة في الصور</string>
+    <string name="screenshot_failed">تعذر التقاط الشاشة</string>
+    <string name="gif_creating">جاري إنشاء GIF...</string>
+    <string name="gif_saved">تم حفظ GIF في الصور</string>
+    <string name="gif_failed">تعذر إنشاء GIF</string>
+    <string name="pip_not_supported">النافذة العائمة تتطلب Android 8.0+</string>
+    <string name="subtitles_loaded">الترجمة مفعّلة</string>
+    <string name="subtitles_off">الترجمة متوقفة</string>
+    <string name="no_subtitle_cues">لم يتم العثور على نصوص ترجمة صالحة</string>
+
+    <string name="sort_by">الترتيب حسب</string>
+    <string name="sort_date_desc">التاريخ (الأحدث أولاً)</string>
+    <string name="sort_date_asc">التاريخ (الأقدم أولاً)</string>
+    <string name="sort_name_asc">الاسم (أ - ي)</string>
+    <string name="sort_size_desc">الحجم (الأكبر أولاً)</string>
+    <string name="sort_duration_desc">المدة (الأطول أولاً)</string>
+
+    <string name="settings_title">الإعدادات</string>
+    <string name="setting_language">اللغة</string>
+    <string name="setting_resume">استكمال التشغيل تلقائياً</string>
+    <string name="setting_double_tap">مدة التقديم بالضغط المزدوج</string>
+    <string name="setting_sensitivity">حساسية السحب للتقديم</string>
+    <string name="setting_brightness_mem">تذكر مستوى الإضاءة</string>
+    <string name="setting_auto_orient">تدوير تلقائي حسب أبعاد الفيديو</string>
+    <string name="setting_auto_pip">نافذة عائمة تلقائية عند الخروج</string>
+    <string name="setting_bg_audio">الاستماع والهاتف مغلق</string>
+    <string name="bg_audio_on">الاستماع في الخلفية مفعّل (حتى والشاشة مطفية)</string>
+    <string name="bg_audio_off">الاستماع في الخلفية متوقف</string>
+    <string name="bg_audio_channel">التشغيل الصوتي في الخلفية</string>
+    <string name="opt_listen_bg_now">الاستماع في الخلفية الآن</string>
+    <string name="setting_open_saf_folder">تصفح مجلد من الذاكرة / SD</string>
+    <string name="setting_refresh">تحديث القائمة</string>
+    <string name="sensitivity_low">بطيئة (دقيقة)</string>
+    <string name="sensitivity_normal">عادية</string>
+    <string name="sensitivity_high">سريعة</string>
+
+    <string name="menu_play_start">تشغيل من البداية</string>
+    <string name="menu_video_info">تفاصيل الفيديو</string>
+    <string name="menu_share">مشاركة الفيديو</string>
+    <string name="menu_delete">حذف الفيديو</string>
+    <string name="delete_confirm_title">حذف الفيديو؟</string>
+    <string name="delete_confirm_msg">هل تريد حذف \"%1$s\" نهائياً من الجهاز؟</string>
+    <string name="deleted_toast">تم حذف الفيديو</string>
+    <string name="delete_failed">تعذر حذف الفيديو</string>
+
+    <string name="more_options">خيارات إضافية</string>
+    <string name="opt_audio_tracks">مسارات الصوت والترجمة</string>
+    <string name="opt_load_subtitle">تحميل ترجمة (.srt / .vtt / .ass)</string>
+    <string name="opt_subtitle_style">حجم وشكل الترجمة</string>
+    <string name="opt_subtitle_sync">ضبط تزامن الترجمة</string>
+    <string name="opt_audio_boost">تضخيم الصوت (حتى 200%)</string>
+    <string name="opt_sleep_timer">مؤقت النوم</string>
+    <string name="opt_ab_repeat">تكرار مقطع A-B</string>
+    <string name="opt_speed">سرعة التشغيل</string>
+    <string name="opt_info">تفاصيل الفيديو</string>
+    <string name="opt_share">مشاركة الفيديو</string>
+
+    <string name="repeat_next">تشغيل تلقائي للمجلد</string>
+    <string name="repeat_one">تكرار الفيديو</string>
+    <string name="repeat_off">تشغيل مرة واحدة</string>
+    <string name="aspect_fit">ملاءمة تلقائية</string>
+    <string name="aspect_crop">ملء الشاشة</string>
+    <string name="aspect_stretch">تمديد</string>
+    <string name="aspect_16_9">16:9</string>
+    <string name="aspect_original">الحجم الأصلي</string>
+    <string name="hold_speed_badge">2.0x ▶▶</string>
+    <string name="cancel">إلغاء</string>
+    <string name="ok">حسناً</string>
+    <string name="on">مفعّل</string>
+    <string name="off">متوقف</string>
+</resources>

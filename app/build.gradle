@@ -1,0 +1,27 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.cinemaplayer.app'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.cinemaplayer.app"
+        minSdk 24
+        targetSdk 34
+        versionCode 4
+        versionName "2.1.0"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_11
+        targetCompatibility JavaVersion.VERSION_11
+    }
+}
